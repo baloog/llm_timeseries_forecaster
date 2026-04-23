@@ -1,0 +1,74 @@
+# Configuration for Classification Task
+
+task: classification
+
+# Data preprocessing
+data:
+  input_length: 50      # Window size for classification
+  train_ratio: 0.8      # 80% train, 20% test
+  normalization: minmax # or 'zscore'
+
+# LSTM Baseline
+lstm:
+  hidden_size: 64
+  n_layers: 1
+  dropout: 0.2
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  validation_split: 0.1
+
+# Direct Query - Heuristic pattern matching
+direct_query:
+  method: pattern_similarity  # Classify based on pattern features
+  use_real_llm: false         # Set to true to use actual LLM API
+  llm_provider: openai
+  # api_key_env: OPENAI_API_KEY  # Uncomment to use real LLM
+
+# Prompt Design - Structured classification prompts
+prompt_design:
+  include_feature_hints: true
+  include_class_examples: true
+  include_statistics: true
+  use_real_llm: false
+  llm_provider: openai
+
+# Tokenization - Token-based pattern analysis
+tokenization:
+  n_tokens: 10           # Number of discrete bins
+  pattern_features: frequency  # or 'transitions'
+  distance_metric: euclidean
+
+# Fine-tuning (Placeholder)
+finetune_llm:
+  model_name: gpt-3.5-turbo
+  epochs: 3
+  batch_size: 32
+  learning_rate: 0.0001
+
+# Model Integration (Placeholder)
+model_integration:
+  encoder_type: lstm
+  llm_model: gpt-3.5-turbo
+  fusion_method: concatenation
+
+# Evaluation
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1
+  generate_plots: true
+  plot_confusion_matrix: true
+  save_plots: true
+
+# Output settings
+output:
+  save_directory: ./outputs
+  save_predictions: true
+  save_metrics: true
+  verbose: true
+
+# Random seed for reproducibility
+seed: 42

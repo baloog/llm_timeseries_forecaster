@@ -1,0 +1,61 @@
+# Default Configuration for LLM Time Series Benchmark
+
+# Task settings
+task: forecasting
+
+# Data settings
+data:
+  input_length: 10
+  output_length: 1
+  train_ratio: 0.8
+  normalization: minmax
+
+# LSTM baseline settings
+lstm:
+  hidden_size: 64
+  n_layers: 1
+  dropout: 0.2
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+
+# Direct Query settings
+direct_query:
+  use_real_llm: false
+  # When use_real_llm is true, configure API details
+  # api_provider: openai  # or 'anthropic'
+  # api_key_env: OPENAI_API_KEY
+
+# Prompt Design settings
+prompt_design:
+  include_examples: true
+  include_statistics: true
+  use_real_llm: false
+
+# Tokenization settings
+tokenization:
+  n_tokens: 10
+  n_grams: 2
+
+# Fine-tuning settings (placeholder)
+finetune_llm:
+  model_name: gpt-3.5-turbo
+  epochs: 3
+  batch_size: 32
+  learning_rate: 0.0001
+
+# Model Integration settings (placeholder)
+model_integration:
+  encoder_type: lstm
+  llm_model: gpt-3.5-turbo
+  fusion_method: concatenation
+
+# Output settings
+output:
+  save_plots: true
+  save_predictions: true
+  save_metrics: true
+  verbose: true
+
+# Random seed
+seed: 42

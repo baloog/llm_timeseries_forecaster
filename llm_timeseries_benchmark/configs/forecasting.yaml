@@ -1,0 +1,74 @@
+# Configuration for Forecasting Task
+
+task: forecasting
+
+# Data preprocessing
+data:
+  input_length: 10      # Look back 10 steps
+  output_length: 1      # Predict 1 step ahead
+  train_ratio: 0.8      # 80% train, 20% test
+  normalization: minmax # or 'zscore'
+
+# LSTM Baseline
+lstm:
+  hidden_size: 64
+  n_layers: 1
+  dropout: 0.2
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  validation_split: 0.1
+
+# Direct Query - Simple heuristic approach
+direct_query:
+  method: extrapolation  # Use recent trend
+  use_real_llm: false    # Set to true to use actual LLM API
+  llm_provider: openai   # Options: openai, anthropic
+  # api_key_env: OPENAI_API_KEY  # Uncomment and set to use real LLM
+
+# Prompt Design - Improved structured prompts
+prompt_design:
+  include_statistics: true
+  include_trend_hint: true
+  include_examples: true
+  use_real_llm: false
+  llm_provider: openai
+
+# Tokenization - Discrete representation
+tokenization:
+  n_tokens: 10      # Number of discrete bins
+  transition_model: ngram  # or 'markov'
+  smoothing: 0.1
+
+# Fine-tuning (Placeholder)
+finetune_llm:
+  model_name: gpt-3.5-turbo
+  epochs: 3
+  batch_size: 32
+  learning_rate: 0.0001
+
+# Model Integration (Placeholder)
+model_integration:
+  encoder_type: lstm
+  llm_model: gpt-3.5-turbo
+  fusion_method: concatenation  # or 'attention', 'weighted_sum'
+
+# Evaluation
+evaluation:
+  metrics:
+    - mae
+    - rmse
+    - mse
+    - mape
+  generate_plots: true
+  save_plots: true
+
+# Output settings
+output:
+  save_directory: ./outputs
+  save_predictions: true
+  save_metrics: true
+  verbose: true
+
+# Random seed for reproducibility
+seed: 42
