@@ -87,10 +87,7 @@ data/processed/*.npy
 data/raw/*
 outputs/checkpoints/*.pth
 outputs/logs/*.log
-outputs/plots/*.png
-outputs/plots/*.pdf
-outputs/tables/*.csv
-outputs/tables/*.json
+
 
 # IDE
 .vscode/
