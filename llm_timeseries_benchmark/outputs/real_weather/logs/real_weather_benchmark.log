@@ -1,0 +1,130 @@
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Logger initialized for real_weather_benchmark
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Real Weather + Electricity Dataset Benchmark
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - 
+================================================================================
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - LOADING AND PREPROCESSING DATA
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Loading real forecasting dataset...
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Loaded forecasting data: X shape (1383, 50, 5), y shape (1383,)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Chronological split: 1106 train samples, 277 test samples
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Normalized forecasting data (minmax)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Loading real classification dataset...
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Loaded classification data: X shape (1383, 50, 5), y shape (1383,)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Chronological split: 1106 train samples, 277 test samples
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Normalized classification data (minmax)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - 
+Forecasting task:
+2026-04-26 13:47:31 - real_weather_benchmark - INFO -   Train: X (1106, 50, 5), y (1106,)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO -   Test:  X (277, 50, 5), y (277,)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - 
+Classification task:
+2026-04-26 13:47:31 - real_weather_benchmark - INFO -   Train: X (1106, 50, 5), y (1106,)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO -   Test:  X (277, 50, 5), y (277,)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO -   Classes: [0 1 2] (0=low, 1=medium, 2=high)
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - 
+================================================================================
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - RUNNING FORECASTING EXPERIMENTS
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - 
+Method: lstm
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - Running LSTM for forecasting...
+2026-04-26 13:47:31 - real_weather_benchmark - INFO - LSTM input_size=5, output_size=1
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved LSTM checkpoint to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\checkpoints\lstm_forecasting_model.pth
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_lstm_metrics.csv
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_lstm_metrics.json
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\forecasting_lstm_predictions.csv
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved forecasting plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_lstm_actual_vs_predicted.png
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved error distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_lstm_error_distribution.png
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Metrics: {'mae': np.float32(0.07749053), 'rmse': np.float32(0.101144634), 'mse': np.float32(0.010230238), 'mape': np.float32(52.613705)}
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - 
+Method: direct_query
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Running Direct Query for forecasting...
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_direct_query_metrics.csv
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_direct_query_metrics.json
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\forecasting_direct_query_predictions.csv
+2026-04-26 13:47:55 - real_weather_benchmark - INFO - Saved forecasting plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_direct_query_actual_vs_predicted.png
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Saved error distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_direct_query_error_distribution.png
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Metrics: {'mae': np.float32(0.108037956), 'rmse': np.float32(0.14791466), 'mse': np.float32(0.021878745), 'mape': np.float32(50.54828)}
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - 
+Method: prompt_design
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Running Prompt Design for forecasting...
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_prompt_design_metrics.csv
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_prompt_design_metrics.json
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\forecasting_prompt_design_predictions.csv
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Saved forecasting plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_prompt_design_actual_vs_predicted.png
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Saved error distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_prompt_design_error_distribution.png
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Metrics: {'mae': np.float32(0.059879586), 'rmse': np.float32(0.08558623), 'mse': np.float32(0.007325002), 'mape': np.float32(33.24926)}
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - 
+Method: tokenization
+2026-04-26 13:47:56 - real_weather_benchmark - INFO - Running Tokenization for forecasting...
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_tokenization_metrics.csv
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\forecasting_tokenization_metrics.json
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\forecasting_tokenization_predictions.csv
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Saved forecasting plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_tokenization_actual_vs_predicted.png
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Saved error distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_forecasting_tokenization_error_distribution.png
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Metrics: {'mae': np.float32(0.08416387), 'rmse': np.float32(0.120171435), 'mse': np.float32(0.0144411735), 'mape': np.float32(40.55839)}
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - 
+================================================================================
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - RUNNING CLASSIFICATION EXPERIMENTS
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - 
+Method: lstm
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - Running LSTM for classification...
+2026-04-26 13:47:57 - real_weather_benchmark - INFO - LSTM input_size=5, output_size=3
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved LSTM checkpoint to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\checkpoints\lstm_classification_model.pth
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_lstm_metrics.csv
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_lstm_metrics.json
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\classification_lstm_predictions.csv
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved confusion matrix to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_lstm_confusion_matrix.png
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved class distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_lstm_class_distribution.png
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Metrics: {'accuracy': 0.6028880866425993, 'precision': 0.6057649207747527, 'recall': 0.6028880866425993, 'f1': 0.6021359781498901}
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - 
+Method: direct_query
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Running Direct Query for classification...
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_direct_query_metrics.csv
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_direct_query_metrics.json
+2026-04-26 13:48:20 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\classification_direct_query_predictions.csv
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved confusion matrix to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_direct_query_confusion_matrix.png
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved class distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_direct_query_class_distribution.png
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Metrics: {'accuracy': 0.27075812274368233, 'precision': 0.28450534736699373, 'recall': 0.27075812274368233, 'f1': 0.25519702222201157}
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - 
+Method: prompt_design
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Running Prompt Design for classification...
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_prompt_design_metrics.csv
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_prompt_design_metrics.json
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\classification_prompt_design_predictions.csv
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved confusion matrix to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_prompt_design_confusion_matrix.png
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Saved class distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_prompt_design_class_distribution.png
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Metrics: {'accuracy': 0.37184115523465705, 'precision': 0.24427593690905963, 'recall': 0.37184115523465705, 'f1': 0.23958583279033482}
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - 
+Method: tokenization
+2026-04-26 13:48:21 - real_weather_benchmark - INFO - Running Tokenization for classification...
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Saved metrics to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_tokenization_metrics.csv
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Saved metrics JSON to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\tables\classification_tokenization_metrics.json
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Saved predictions to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\predictions\classification_tokenization_predictions.csv
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Saved confusion matrix to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_tokenization_confusion_matrix.png
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Saved class distribution plot to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather\plots\real_classification_tokenization_class_distribution.png
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Metrics: {'accuracy': 0.5126353790613718, 'precision': 0.5146592884994559, 'recall': 0.5126353790613718, 'f1': 0.5128834066933917}
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - 
+================================================================================
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - SUMMARY
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - 
+Forecasting Results:
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   lstm            MAE=0.0775  RMSE=0.1011
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   direct_query    MAE=0.1080  RMSE=0.1479
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   prompt_design   MAE=0.0599  RMSE=0.0856
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   tokenization    MAE=0.0842  RMSE=0.1202
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - 
+Classification Results:
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   lstm            Acc=0.6029  F1=0.6021
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   direct_query    Acc=0.2708  F1=0.2552
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   prompt_design   Acc=0.3718  F1=0.2396
+2026-04-26 13:48:22 - real_weather_benchmark - INFO -   tokenization    Acc=0.5126  F1=0.5129
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - 
+All outputs saved to: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\real_weather
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - ================================================================================
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - Benchmark completed successfully!
+2026-04-26 13:48:22 - real_weather_benchmark - INFO - ================================================================================

@@ -1,0 +1,10 @@
+{
+  "method": "prompt_design",
+  "task": "classification",
+  "metrics": {
+    "accuracy": 0.37184115523465705,
+    "precision": 0.24427593690905963,
+    "recall": 0.37184115523465705,
+    "f1": 0.23958583279033482
+  }
+}

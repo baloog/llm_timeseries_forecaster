@@ -83,7 +83,10 @@ dmypy.json
 .pyre/
 
 # Project-specific
-data/processed/*.npy
+PROJECT_DOCUMENTATION.md
+PROJECT_UNDERSTANDING_REPORT.md
+outputs/OUTPUTS_SUMMARY_REPORT.md
+outputs/PRESENTATION_NOTES.md
 data/raw/*
 outputs/checkpoints/*.pth
 outputs/logs/*.log

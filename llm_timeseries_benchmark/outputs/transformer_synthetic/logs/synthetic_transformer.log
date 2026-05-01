@@ -1,0 +1,181 @@
+2026-04-27 22:28:56,223 - INFO - ======================================================================
+2026-04-27 22:28:56,223 - INFO - SYNTHETIC TRANSFORMER EXPERIMENT
+2026-04-27 22:28:56,223 - INFO - ======================================================================
+2026-04-27 22:28:56,223 - INFO - Device: cpu
+2026-04-27 22:28:56,223 - INFO - 
+Model Hyperparameters:
+2026-04-27 22:28:56,223 - INFO -   d_model: 64
+2026-04-27 22:28:56,223 - INFO -   nhead: 4
+2026-04-27 22:28:56,223 - INFO -   num_layers: 2
+2026-04-27 22:28:56,224 - INFO -   dim_feedforward: 128
+2026-04-27 22:28:56,224 - INFO -   dropout: 0.1
+2026-04-27 22:28:56,224 - INFO -   batch_size: 32
+2026-04-27 22:28:56,224 - INFO -   learning_rate: 0.001
+2026-04-27 22:28:56,224 - INFO -   epochs: 30
+2026-04-27 22:28:56,224 - INFO -   early_stopping_patience: 5
+2026-04-27 22:28:56,224 - INFO - ======================================================================
+2026-04-27 22:28:56,224 - INFO - LOADING STANDARDIZED DATA
+2026-04-27 22:28:56,224 - INFO - ======================================================================
+2026-04-27 22:28:56,224 - INFO - Found: forecasting_X_train.npy
+2026-04-27 22:28:56,225 - INFO - Found: forecasting_X_val.npy
+2026-04-27 22:28:56,225 - INFO - Found: forecasting_X_test.npy
+2026-04-27 22:28:56,225 - INFO - Found: forecasting_y_train.npy
+2026-04-27 22:28:56,225 - INFO - Found: forecasting_y_val.npy
+2026-04-27 22:28:56,225 - INFO - Found: forecasting_y_test.npy
+2026-04-27 22:28:56,225 - INFO - Found: classification_X_train.npy
+2026-04-27 22:28:56,225 - INFO - Found: classification_X_val.npy
+2026-04-27 22:28:56,225 - INFO - Found: classification_X_test.npy
+2026-04-27 22:28:56,225 - INFO - Found: classification_y_train.npy
+2026-04-27 22:28:56,225 - INFO - Found: classification_y_val.npy
+2026-04-27 22:28:56,225 - INFO - Found: classification_y_test.npy
+2026-04-27 22:28:56,225 - INFO - 
+Loading forecasting data...
+2026-04-27 22:28:56,226 - INFO - forecast_X_train: (665, 50, 1)
+2026-04-27 22:28:56,226 - INFO - forecast_X_val: (142, 50, 1)
+2026-04-27 22:28:56,226 - INFO - forecast_X_test: (143, 50, 1)
+2026-04-27 22:28:56,226 - INFO - forecast_y_train: (665, 1)
+2026-04-27 22:28:56,227 - INFO - 
+Loading classification data...
+2026-04-27 22:28:56,227 - INFO - class_X_train: (350, 50, 1)
+2026-04-27 22:28:56,227 - INFO - class_X_val: (75, 50, 1)
+2026-04-27 22:28:56,227 - INFO - class_X_test: (75, 50, 1)
+2026-04-27 22:28:56,228 - INFO - class_y_train: (350,)
+2026-04-27 22:28:56,228 - INFO - 
+======================================================================
+2026-04-27 22:28:56,228 - INFO - FORECASTING TASK
+2026-04-27 22:28:56,228 - INFO - ======================================================================
+2026-04-27 22:28:56,230 - INFO - Train batches: 21
+2026-04-27 22:28:56,230 - INFO - Val batches: 5
+2026-04-27 22:28:56,230 - INFO - Test batches: 5
+2026-04-27 22:28:56,230 - INFO - Input dimension: 1
+2026-04-27 22:28:56,277 - INFO - Model parameters: 67137
+2026-04-27 22:28:56,277 - INFO - 
+======================================================================
+2026-04-27 22:28:56,277 - INFO - TRAINING FORECASTING MODEL
+2026-04-27 22:28:56,277 - INFO - ======================================================================
+2026-04-27 22:28:57,765 - INFO - Epoch 1/30 - Train Loss: 0.813185, Val Loss: 0.661073
+2026-04-27 22:28:57,774 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_forecasting.pt
+2026-04-27 22:28:58,292 - INFO - Epoch 2/30 - Train Loss: 0.269339, Val Loss: 0.485098
+2026-04-27 22:28:58,296 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_forecasting.pt
+2026-04-27 22:28:58,856 - INFO - Epoch 3/30 - Train Loss: 0.129590, Val Loss: 0.093321
+2026-04-27 22:28:58,860 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_forecasting.pt
+2026-04-27 22:28:59,405 - INFO - Epoch 4/30 - Train Loss: 0.074411, Val Loss: 0.074453
+2026-04-27 22:28:59,409 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_forecasting.pt
+2026-04-27 22:28:59,986 - INFO - Epoch 5/30 - Train Loss: 0.052236, Val Loss: 0.084110
+2026-04-27 22:29:00,561 - INFO - Epoch 6/30 - Train Loss: 0.044216, Val Loss: 0.101823
+2026-04-27 22:29:01,129 - INFO - Epoch 7/30 - Train Loss: 0.045138, Val Loss: 0.112506
+2026-04-27 22:29:01,697 - INFO - Epoch 8/30 - Train Loss: 0.044319, Val Loss: 0.077052
+2026-04-27 22:29:02,249 - INFO - Epoch 9/30 - Train Loss: 0.039133, Val Loss: 0.094408
+2026-04-27 22:29:02,249 - INFO - Early stopping triggered after 9 epochs (patience=5)
+2026-04-27 22:29:02,256 - INFO - 
+======================================================================
+2026-04-27 22:29:02,256 - INFO - EVALUATING FORECASTING MODEL
+2026-04-27 22:29:02,256 - INFO - ======================================================================
+2026-04-27 22:29:02,267 - INFO - MAE: 0.201764
+2026-04-27 22:29:02,267 - INFO - RMSE: 0.245166
+2026-04-27 22:29:02,267 - INFO - MAPE: 65.62%
+2026-04-27 22:29:02,268 - INFO - 
+Creating forecasting plots...
+2026-04-27 22:29:02,552 - INFO - Saved: transformer_forecasting_actual_vs_predicted.png
+2026-04-27 22:29:02,692 - INFO - Saved: transformer_forecasting_error_distribution.png
+2026-04-27 22:29:02,855 - INFO - Saved: transformer_forecasting_loss_curve.png
+2026-04-27 22:29:02,856 - INFO - Saved: transformer_forecasting_results.csv
+2026-04-27 22:29:02,857 - INFO - Saved: transformer_forecasting_predictions.csv
+2026-04-27 22:29:02,857 - INFO - 
+======================================================================
+2026-04-27 22:29:02,857 - INFO - CLASSIFICATION TASK
+2026-04-27 22:29:02,857 - INFO - ======================================================================
+2026-04-27 22:29:02,858 - INFO - Train batches: 11
+2026-04-27 22:29:02,858 - INFO - Val batches: 3
+2026-04-27 22:29:02,858 - INFO - Test batches: 3
+2026-04-27 22:29:02,858 - INFO - Input dimension: 1
+2026-04-27 22:29:02,858 - INFO - Number of classes: 3
+2026-04-27 22:29:02,863 - INFO - Model parameters: 67267
+2026-04-27 22:29:02,863 - INFO - 
+======================================================================
+2026-04-27 22:29:02,863 - INFO - TRAINING CLASSIFICATION MODEL
+2026-04-27 22:29:02,864 - INFO - ======================================================================
+2026-04-27 22:29:03,158 - INFO - Epoch 1/30 - Train Loss: 0.991616, Val Loss: 0.689122
+2026-04-27 22:29:03,162 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:03,451 - INFO - Epoch 2/30 - Train Loss: 0.635477, Val Loss: 0.404599
+2026-04-27 22:29:03,454 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:03,736 - INFO - Epoch 3/30 - Train Loss: 0.445782, Val Loss: 0.292867
+2026-04-27 22:29:03,741 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:04,040 - INFO - Epoch 4/30 - Train Loss: 0.346173, Val Loss: 0.210715
+2026-04-27 22:29:04,044 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:04,325 - INFO - Epoch 5/30 - Train Loss: 0.268437, Val Loss: 0.240422
+2026-04-27 22:29:04,616 - INFO - Epoch 6/30 - Train Loss: 0.246210, Val Loss: 0.221917
+2026-04-27 22:29:04,921 - INFO - Epoch 7/30 - Train Loss: 0.241665, Val Loss: 0.226191
+2026-04-27 22:29:05,221 - INFO - Epoch 8/30 - Train Loss: 0.192953, Val Loss: 0.084398
+2026-04-27 22:29:05,225 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:05,515 - INFO - Epoch 9/30 - Train Loss: 0.105424, Val Loss: 0.053147
+2026-04-27 22:29:05,519 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:05,824 - INFO - Epoch 10/30 - Train Loss: 0.074041, Val Loss: 0.037945
+2026-04-27 22:29:05,828 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:06,142 - INFO - Epoch 11/30 - Train Loss: 0.056814, Val Loss: 0.043260
+2026-04-27 22:29:06,447 - INFO - Epoch 12/30 - Train Loss: 0.055288, Val Loss: 0.038783
+2026-04-27 22:29:06,727 - INFO - Epoch 13/30 - Train Loss: 0.034409, Val Loss: 0.032569
+2026-04-27 22:29:06,732 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:07,036 - INFO - Epoch 14/30 - Train Loss: 0.049073, Val Loss: 0.011908
+2026-04-27 22:29:07,040 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:07,350 - INFO - Epoch 15/30 - Train Loss: 0.017846, Val Loss: 0.004847
+2026-04-27 22:29:07,354 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:07,670 - INFO - Epoch 16/30 - Train Loss: 0.010373, Val Loss: 0.001938
+2026-04-27 22:29:07,674 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:07,972 - INFO - Epoch 17/30 - Train Loss: 0.012588, Val Loss: 0.019409
+2026-04-27 22:29:08,295 - INFO - Epoch 18/30 - Train Loss: 0.007381, Val Loss: 0.001928
+2026-04-27 22:29:08,299 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:08,640 - INFO - Epoch 19/30 - Train Loss: 0.005508, Val Loss: 0.001306
+2026-04-27 22:29:08,644 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:08,964 - INFO - Epoch 20/30 - Train Loss: 0.008835, Val Loss: 0.001335
+2026-04-27 22:29:09,277 - INFO - Epoch 21/30 - Train Loss: 0.004628, Val Loss: 0.001400
+2026-04-27 22:29:09,564 - INFO - Epoch 22/30 - Train Loss: 0.007555, Val Loss: 0.000973
+2026-04-27 22:29:09,568 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:09,875 - INFO - Epoch 23/30 - Train Loss: 0.005602, Val Loss: 0.000899
+2026-04-27 22:29:09,878 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:10,171 - INFO - Epoch 24/30 - Train Loss: 0.003342, Val Loss: 0.000943
+2026-04-27 22:29:10,452 - INFO - Epoch 25/30 - Train Loss: 0.002275, Val Loss: 0.000913
+2026-04-27 22:29:10,744 - INFO - Epoch 26/30 - Train Loss: 0.001801, Val Loss: 0.000807
+2026-04-27 22:29:10,754 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:11,047 - INFO - Epoch 27/30 - Train Loss: 0.002004, Val Loss: 0.000723
+2026-04-27 22:29:11,051 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:11,359 - INFO - Epoch 28/30 - Train Loss: 0.003106, Val Loss: 0.001323
+2026-04-27 22:29:11,655 - INFO - Epoch 29/30 - Train Loss: 0.022540, Val Loss: 0.000652
+2026-04-27 22:29:11,659 - INFO - Best model saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 22:29:11,913 - INFO - Epoch 30/30 - Train Loss: 0.038311, Val Loss: 0.102315
+2026-04-27 22:29:11,917 - INFO - 
+======================================================================
+2026-04-27 22:29:11,917 - INFO - EVALUATING CLASSIFICATION MODEL
+2026-04-27 22:29:11,917 - INFO - ======================================================================
+2026-04-27 22:29:11,937 - INFO - Accuracy: 1.000000
+2026-04-27 22:29:11,937 - INFO - Precision: 1.000000
+2026-04-27 22:29:11,937 - INFO - Recall: 1.000000
+2026-04-27 22:29:11,937 - INFO - F1-Score: 1.000000
+2026-04-27 22:29:11,938 - INFO - 
+Classification Report:
+2026-04-27 22:29:11,941 - INFO -               precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        23
+           1       1.00      1.00      1.00        26
+           2       1.00      1.00      1.00        26
+
+    accuracy                           1.00        75
+   macro avg       1.00      1.00      1.00        75
+weighted avg       1.00      1.00      1.00        75
+
+2026-04-27 22:29:11,942 - INFO - 
+Creating classification plots...
+2026-04-27 22:29:12,135 - INFO - Saved: transformer_classification_confusion_matrix.png
+2026-04-27 22:29:12,273 - INFO - Saved: transformer_classification_class_distribution.png
+2026-04-27 22:29:12,436 - INFO - Saved: transformer_classification_loss_curve.png
+2026-04-27 22:29:12,437 - INFO - Saved: transformer_classification_results.csv
+2026-04-27 22:29:12,438 - INFO - Saved: transformer_classification_predictions.csv
+2026-04-27 22:29:12,438 - INFO - 
+Saving training history...
+2026-04-27 22:29:12,439 - INFO - Saved: transformer_training_history.csv
+2026-04-27 22:29:12,439 - INFO - 
+======================================================================
+2026-04-27 22:29:12,439 - INFO - EXPERIMENT COMPLETE
+2026-04-27 22:29:12,439 - INFO - ======================================================================
+2026-04-27 22:29:12,439 - INFO - All outputs saved to: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic
+2026-04-27 22:29:12,439 - INFO - Log file: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\logs\synthetic_transformer.log

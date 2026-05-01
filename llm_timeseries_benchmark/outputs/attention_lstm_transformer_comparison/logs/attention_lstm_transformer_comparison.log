@@ -1,0 +1,104 @@
+2026-04-27 23:12:35,358 - INFO - Project root: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark
+2026-04-27 23:12:35,358 - INFO - Using standardized data from: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data
+2026-04-27 23:12:35,358 - INFO - Experiment output directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison
+2026-04-27 23:12:35,358 - INFO - Device used: cpu
+2026-04-27 23:12:35,359 - INFO - Random seed: 42
+2026-04-27 23:12:35,359 - INFO - Transformer hyperparameters: {'d_model': 64, 'nhead': 4, 'num_layers': 2, 'dim_feedforward': 128, 'dropout': 0.1}
+2026-04-27 23:12:35,359 - INFO - LSTM hyperparameters: {'hidden_size': 64, 'num_layers': 2, 'dropout': 0.1}
+2026-04-27 23:12:35,359 - INFO - Training hyperparameters: epochs=30, batch_size=32, learning_rate=0.001000, early_stopping_patience=5
+2026-04-27 23:12:35,360 - INFO - Dataset shapes:
+2026-04-27 23:12:35,360 - INFO - forecast_X_train: (665, 50, 1)
+2026-04-27 23:12:35,360 - INFO - forecast_X_val: (142, 50, 1)
+2026-04-27 23:12:35,360 - INFO - forecast_X_test: (143, 50, 1)
+2026-04-27 23:12:35,360 - INFO - forecast_y_train: (665, 1)
+2026-04-27 23:12:35,360 - INFO - forecast_y_val: (142, 1)
+2026-04-27 23:12:35,360 - INFO - forecast_y_test: (143, 1)
+2026-04-27 23:12:35,360 - INFO - class_X_train: (350, 50, 1)
+2026-04-27 23:12:35,360 - INFO - class_X_val: (75, 50, 1)
+2026-04-27 23:12:35,360 - INFO - class_X_test: (75, 50, 1)
+2026-04-27 23:12:35,360 - INFO - class_y_train: (350,)
+2026-04-27 23:12:35,361 - INFO - class_y_val: (75,)
+2026-04-27 23:12:35,361 - INFO - class_y_test: (75,)
+2026-04-27 23:12:35,361 - INFO - Forecast feature count: 1
+2026-04-27 23:12:35,361 - INFO - Classification feature count: 1
+2026-04-27 23:12:35,361 - INFO - Classification class count: 3
+2026-04-27 23:12:35,375 - INFO - Forecast LSTM parameter count: 50497
+2026-04-27 23:12:35,376 - INFO - Classification LSTM parameter count: 50627
+2026-04-27 23:12:35,376 - INFO - Forecast Transformer parameter count: 67137
+2026-04-27 23:12:35,376 - INFO - Classification Transformer parameter count: 67267
+2026-04-27 23:12:36,426 - INFO - Forecasting LSTM epoch 1/30 - train_loss=0.796989 - val_loss=0.623832
+2026-04-27 23:12:36,429 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_forecasting.pt
+2026-04-27 23:12:36,756 - INFO - Forecasting LSTM epoch 2/30 - train_loss=0.390197 - val_loss=0.352523
+2026-04-27 23:12:36,758 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_forecasting.pt
+2026-04-27 23:12:37,088 - INFO - Forecasting LSTM epoch 3/30 - train_loss=0.185926 - val_loss=0.173478
+2026-04-27 23:12:37,090 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_forecasting.pt
+2026-04-27 23:12:37,416 - INFO - Forecasting LSTM epoch 4/30 - train_loss=0.084381 - val_loss=0.085856
+2026-04-27 23:12:37,418 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_forecasting.pt
+2026-04-27 23:12:37,742 - INFO - Forecasting LSTM epoch 5/30 - train_loss=0.060097 - val_loss=0.053231
+2026-04-27 23:12:37,743 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_forecasting.pt
+2026-04-27 23:12:38,066 - INFO - Forecasting LSTM epoch 6/30 - train_loss=0.054852 - val_loss=0.101510
+2026-04-27 23:12:38,387 - INFO - Forecasting LSTM epoch 7/30 - train_loss=0.054328 - val_loss=0.059025
+2026-04-27 23:12:38,708 - INFO - Forecasting LSTM epoch 8/30 - train_loss=0.046327 - val_loss=0.055977
+2026-04-27 23:12:39,038 - INFO - Forecasting LSTM epoch 9/30 - train_loss=0.047012 - val_loss=0.060126
+2026-04-27 23:12:39,361 - INFO - Forecasting LSTM epoch 10/30 - train_loss=0.044090 - val_loss=0.062906
+2026-04-27 23:12:39,361 - INFO - Forecasting LSTM early stopping triggered at epoch 10
+2026-04-27 23:12:39,534 - INFO - Classification LSTM epoch 1/30 - train_loss=1.103866 - val_loss=1.103894
+2026-04-27 23:12:39,535 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:39,711 - INFO - Classification LSTM epoch 2/30 - train_loss=1.097199 - val_loss=1.098459
+2026-04-27 23:12:39,713 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:39,884 - INFO - Classification LSTM epoch 3/30 - train_loss=1.092970 - val_loss=1.089779
+2026-04-27 23:12:39,886 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:40,056 - INFO - Classification LSTM epoch 4/30 - train_loss=1.070763 - val_loss=1.032491
+2026-04-27 23:12:40,057 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:40,227 - INFO - Classification LSTM epoch 5/30 - train_loss=0.935669 - val_loss=0.760206
+2026-04-27 23:12:40,229 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:40,403 - INFO - Classification LSTM epoch 6/30 - train_loss=0.792410 - val_loss=0.668705
+2026-04-27 23:12:40,405 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:40,580 - INFO - Classification LSTM epoch 7/30 - train_loss=0.753307 - val_loss=0.745055
+2026-04-27 23:12:40,750 - INFO - Classification LSTM epoch 8/30 - train_loss=0.618969 - val_loss=0.530138
+2026-04-27 23:12:40,751 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:40,928 - INFO - Classification LSTM epoch 9/30 - train_loss=0.561213 - val_loss=0.492285
+2026-04-27 23:12:40,930 - INFO - Saved improved checkpoint: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\lstm_classification.pt
+2026-04-27 23:12:41,098 - INFO - Classification LSTM epoch 10/30 - train_loss=0.634427 - val_loss=1.020472
+2026-04-27 23:12:41,270 - INFO - Classification LSTM epoch 11/30 - train_loss=0.832174 - val_loss=0.789415
+2026-04-27 23:12:41,439 - INFO - Classification LSTM epoch 12/30 - train_loss=0.683996 - val_loss=0.658722
+2026-04-27 23:12:41,613 - INFO - Classification LSTM epoch 13/30 - train_loss=0.645843 - val_loss=0.648338
+2026-04-27 23:12:41,788 - INFO - Classification LSTM epoch 14/30 - train_loss=0.630507 - val_loss=0.637863
+2026-04-27 23:12:41,788 - INFO - Classification LSTM early stopping triggered at epoch 14
+2026-04-27 23:12:41,798 - INFO - Loaded compatible Transformer checkpoint for forecasting from F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_forecasting.pt
+2026-04-27 23:12:41,798 - INFO - Saved experiment copy of checkpoint to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\attention_transformer_forecasting.pt
+2026-04-27 23:12:41,812 - INFO - Forecasting Transformer reused a compatible previous checkpoint.
+2026-04-27 23:12:41,821 - INFO - Loaded compatible Transformer checkpoint for classification from F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\transformer_synthetic\checkpoints\best_transformer_classification.pt
+2026-04-27 23:12:41,821 - INFO - Saved experiment copy of checkpoint to F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\checkpoints\attention_transformer_classification.pt
+2026-04-27 23:12:41,823 - INFO - Classification Transformer reused a compatible previous checkpoint.
+2026-04-27 23:12:41,823 - INFO - Forecasting LSTM early stopped: True
+2026-04-27 23:12:41,823 - INFO - Classification LSTM early stopped: True
+2026-04-27 23:12:41,823 - INFO - Forecasting Transformer early stopped: False
+2026-04-27 23:12:41,823 - INFO - Classification Transformer early stopped: False
+2026-04-27 23:12:41,863 - INFO - Forecasting LSTM MAE: 0.188399
+2026-04-27 23:12:41,864 - INFO - Forecasting LSTM RMSE: 0.230244
+2026-04-27 23:12:41,864 - INFO - Forecasting LSTM MAPE: 56.471230
+2026-04-27 23:12:41,864 - INFO - Forecasting Transformer MAE: 0.201764
+2026-04-27 23:12:41,864 - INFO - Forecasting Transformer RMSE: 0.245166
+2026-04-27 23:12:41,864 - INFO - Forecasting Transformer MAPE: 65.624641
+2026-04-27 23:12:41,864 - INFO - Classification LSTM accuracy: 0.666667
+2026-04-27 23:12:41,864 - INFO - Classification LSTM precision: 0.660343
+2026-04-27 23:12:41,864 - INFO - Classification LSTM recall: 0.666667
+2026-04-27 23:12:41,864 - INFO - Classification LSTM f1_score: 0.658831
+2026-04-27 23:12:41,864 - INFO - Classification Transformer accuracy: 1.000000
+2026-04-27 23:12:41,864 - INFO - Classification Transformer precision: 1.000000
+2026-04-27 23:12:41,864 - INFO - Classification Transformer recall: 1.000000
+2026-04-27 23:12:41,864 - INFO - Classification Transformer f1_score: 1.000000
+2026-04-27 23:12:44,501 - INFO - Saved attention artifacts for forecasting
+2026-04-27 23:12:45,191 - INFO - Saved attention artifacts for classification
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\tables\forecasting_lstm_vs_transformer_results.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\tables\classification_lstm_vs_transformer_results.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\tables\training_history_lstm_vs_transformer.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\predictions\forecasting_lstm_predictions.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\predictions\forecasting_transformer_predictions.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\predictions\classification_lstm_predictions.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\predictions\classification_transformer_predictions.csv
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\attention\forecasting_average_attention_heatmap.png
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\attention\classification_average_attention_heatmap.png
+2026-04-27 23:12:45,192 - INFO - Saved output path: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\attention_lstm_transformer_comparison\README.md
+2026-04-27 23:12:45,192 - INFO - Experiment completed successfully.

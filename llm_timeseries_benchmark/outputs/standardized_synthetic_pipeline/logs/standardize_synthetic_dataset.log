@@ -1,0 +1,206 @@
+2026-04-27 22:20:51,210 - INFO - 
+======================================================================
+2026-04-27 22:20:51,210 - INFO - STANDARDIZED SYNTHETIC DATASET PIPELINE
+2026-04-27 22:20:51,210 - INFO - ======================================================================
+2026-04-27 22:20:51,210 - INFO - Project root: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark
+2026-04-27 22:20:51,210 - INFO - Data directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed
+2026-04-27 22:20:51,211 - INFO - Output directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline
+2026-04-27 22:20:51,211 - INFO - ======================================================================
+2026-04-27 22:20:51,211 - INFO - LOADING SYNTHETIC DATA
+2026-04-27 22:20:51,211 - INFO - ======================================================================
+2026-04-27 22:20:51,211 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\forecasting_data.npy
+2026-04-27 22:20:51,211 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\classification_data.npy
+2026-04-27 22:20:51,211 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\classification_labels.npy
+2026-04-27 22:20:51,211 - INFO - 
+Loading forecasting data...
+2026-04-27 22:20:51,212 - INFO - Loaded X_forecast shape: (1000,)
+2026-04-27 22:20:51,212 - ERROR - ERROR: create_sliding_windows() got an unexpected keyword argument 'sequence_length'
+Traceback (most recent call last):
+  File "F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\src\standardized_pipeline\standardize_synthetic_dataset.py", line 472, in main
+    X_forecast, y_forecast, X_class, y_class = load_synthetic_data(data_dir, logger)
+                                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\src\standardized_pipeline\standardize_synthetic_dataset.py", line 124, in load_synthetic_data
+    X_forecast_windows, y_forecast = create_sliding_windows(X_forecast, sequence_length=50, output_length=1)
+                                     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: create_sliding_windows() got an unexpected keyword argument 'sequence_length'
+2026-04-27 22:21:37,822 - INFO - 
+======================================================================
+2026-04-27 22:21:37,822 - INFO - STANDARDIZED SYNTHETIC DATASET PIPELINE
+2026-04-27 22:21:37,822 - INFO - ======================================================================
+2026-04-27 22:21:37,822 - INFO - Project root: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark
+2026-04-27 22:21:37,822 - INFO - Data directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed
+2026-04-27 22:21:37,823 - INFO - Output directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline
+2026-04-27 22:21:37,823 - INFO - ======================================================================
+2026-04-27 22:21:37,823 - INFO - LOADING SYNTHETIC DATA
+2026-04-27 22:21:37,823 - INFO - ======================================================================
+2026-04-27 22:21:37,823 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\forecasting_data.npy
+2026-04-27 22:21:37,823 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\classification_data.npy
+2026-04-27 22:21:37,823 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\classification_labels.npy
+2026-04-27 22:21:37,823 - INFO - 
+Loading forecasting data...
+2026-04-27 22:21:37,823 - INFO - Loaded X_forecast shape: (1000,)
+2026-04-27 22:21:37,824 - INFO - Created windows - X shape: (950, 50), y shape: (950, 1)
+2026-04-27 22:21:37,824 - INFO - 
+Loading classification data...
+2026-04-27 22:21:37,825 - INFO - Loaded X_class shape: (500, 50)
+2026-04-27 22:21:37,825 - INFO - Loaded y_class shape: (500,)
+2026-04-27 22:21:37,825 - INFO - Class distribution: [167 167 166]
+2026-04-27 22:21:37,825 - INFO - 
+======================================================================
+2026-04-27 22:21:37,825 - INFO - HANDLING SHAPE CONVERSIONS
+2026-04-27 22:21:37,825 - INFO - ======================================================================
+2026-04-27 22:21:37,825 - INFO - [Forecasting] Original shape: (950, 50)
+2026-04-27 22:21:37,825 - INFO - [Forecasting] Converted 2D to 3D: (950, 50) -> (950, 50, 1)
+2026-04-27 22:21:37,825 - INFO - [Classification] Original shape: (500, 50)
+2026-04-27 22:21:37,825 - INFO - [Classification] Converted 2D to 3D: (500, 50) -> (500, 50, 1)
+2026-04-27 22:21:37,825 - INFO - 
+======================================================================
+2026-04-27 22:21:37,826 - INFO - CREATING CHRONOLOGICAL SPLITS
+2026-04-27 22:21:37,826 - INFO - ======================================================================
+2026-04-27 22:21:37,826 - INFO - Chronological split: train_idx=665, val_idx=807, total=950
+2026-04-27 22:21:37,826 - INFO - Forecasting splits created
+2026-04-27 22:21:37,826 - INFO - Chronological split: train_idx=350, val_idx=425, total=500
+2026-04-27 22:21:37,826 - INFO - Classification splits created
+2026-04-27 22:21:37,826 - INFO - 
+======================================================================
+2026-04-27 22:21:37,826 - INFO - NORMALIZING DATA
+2026-04-27 22:21:37,826 - INFO - ======================================================================
+2026-04-27 22:21:37,826 - INFO - 
+[Forecasting] Normalizing data...
+2026-04-27 22:21:37,827 - INFO - [Forecasting] Fit X_scaler on training set: (665, 50)
+2026-04-27 22:21:37,827 - INFO - [Forecasting] Normalized train: (665, 50, 1)
+2026-04-27 22:21:37,828 - INFO - [Forecasting] Normalized val: (142, 50, 1)
+2026-04-27 22:21:37,828 - INFO - [Forecasting] Normalized test: (143, 50, 1)
+2026-04-27 22:21:37,828 - ERROR - ERROR: 'NoneType' object has no attribute 'reshape'
+Traceback (most recent call last):
+  File "F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\src\standardized_pipeline\standardize_synthetic_dataset.py", line 504, in main
+    forecast_splits_norm, forecast_y_norm, forecast_scalers = normalize_data(
+                                                              ~~~~~~~~~~~~~~^
+        forecast_splits_raw,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        logger=logger
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\src\standardized_pipeline\standardize_synthetic_dataset.py", line 259, in normalize_data
+    y_train_reshaped = y_train.reshape(-1, 1)
+                       ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'reshape'
+2026-04-27 22:22:03,888 - INFO - 
+======================================================================
+2026-04-27 22:22:03,888 - INFO - STANDARDIZED SYNTHETIC DATASET PIPELINE
+2026-04-27 22:22:03,888 - INFO - ======================================================================
+2026-04-27 22:22:03,888 - INFO - Project root: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark
+2026-04-27 22:22:03,888 - INFO - Data directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed
+2026-04-27 22:22:03,888 - INFO - Output directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline
+2026-04-27 22:22:03,889 - INFO - ======================================================================
+2026-04-27 22:22:03,889 - INFO - LOADING SYNTHETIC DATA
+2026-04-27 22:22:03,889 - INFO - ======================================================================
+2026-04-27 22:22:03,889 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\forecasting_data.npy
+2026-04-27 22:22:03,889 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\classification_data.npy
+2026-04-27 22:22:03,889 - INFO - Found: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed\classification_labels.npy
+2026-04-27 22:22:03,889 - INFO - 
+Loading forecasting data...
+2026-04-27 22:22:03,889 - INFO - Loaded X_forecast shape: (1000,)
+2026-04-27 22:22:03,891 - INFO - Created windows - X shape: (950, 50), y shape: (950, 1)
+2026-04-27 22:22:03,891 - INFO - 
+Loading classification data...
+2026-04-27 22:22:03,891 - INFO - Loaded X_class shape: (500, 50)
+2026-04-27 22:22:03,891 - INFO - Loaded y_class shape: (500,)
+2026-04-27 22:22:03,891 - INFO - Class distribution: [167 167 166]
+2026-04-27 22:22:03,891 - INFO - 
+======================================================================
+2026-04-27 22:22:03,891 - INFO - HANDLING SHAPE CONVERSIONS
+2026-04-27 22:22:03,891 - INFO - ======================================================================
+2026-04-27 22:22:03,892 - INFO - [Forecasting] Original shape: (950, 50)
+2026-04-27 22:22:03,892 - INFO - [Forecasting] Converted 2D to 3D: (950, 50) -> (950, 50, 1)
+2026-04-27 22:22:03,892 - INFO - [Classification] Original shape: (500, 50)
+2026-04-27 22:22:03,892 - INFO - [Classification] Converted 2D to 3D: (500, 50) -> (500, 50, 1)
+2026-04-27 22:22:03,892 - INFO - 
+======================================================================
+2026-04-27 22:22:03,892 - INFO - CREATING CHRONOLOGICAL SPLITS
+2026-04-27 22:22:03,892 - INFO - ======================================================================
+2026-04-27 22:22:03,892 - INFO - Chronological split: train_idx=665, val_idx=807, total=950
+2026-04-27 22:22:03,892 - INFO - Forecasting splits created
+2026-04-27 22:22:03,892 - INFO - Chronological split: train_idx=350, val_idx=425, total=500
+2026-04-27 22:22:03,892 - INFO - Classification splits created
+2026-04-27 22:22:03,892 - INFO - 
+======================================================================
+2026-04-27 22:22:03,892 - INFO - NORMALIZING DATA
+2026-04-27 22:22:03,892 - INFO - ======================================================================
+2026-04-27 22:22:03,892 - INFO - 
+[Forecasting] Normalizing data...
+2026-04-27 22:22:03,893 - INFO - [Forecasting] Fit X_scaler on training set: (665, 50)
+2026-04-27 22:22:03,893 - INFO - [Forecasting] Normalized train: (665, 50, 1)
+2026-04-27 22:22:03,894 - INFO - [Forecasting] Normalized val: (142, 50, 1)
+2026-04-27 22:22:03,894 - INFO - [Forecasting] Normalized test: (143, 50, 1)
+2026-04-27 22:22:03,895 - INFO - [Forecasting] Fit y_scaler on training targets: (665, 1)
+2026-04-27 22:22:03,895 - INFO - [Forecasting] Normalized y_train: (665, 1)
+2026-04-27 22:22:03,895 - INFO - [Forecasting] Normalized y_val: (142, 1)
+2026-04-27 22:22:03,895 - INFO - [Forecasting] Normalized y_test: (143, 1)
+2026-04-27 22:22:03,895 - INFO - 
+[Classification] Normalizing data...
+2026-04-27 22:22:03,895 - INFO - [Classification] Fit X_scaler on training set: (350, 50)
+2026-04-27 22:22:03,896 - INFO - [Classification] Normalized train: (350, 50, 1)
+2026-04-27 22:22:03,896 - INFO - [Classification] Normalized val: (75, 50, 1)
+2026-04-27 22:22:03,896 - INFO - [Classification] Normalized test: (75, 50, 1)
+2026-04-27 22:22:03,896 - INFO - 
+======================================================================
+2026-04-27 22:22:03,896 - INFO - SAVING STANDARDIZED DATA
+2026-04-27 22:22:03,896 - INFO - ======================================================================
+2026-04-27 22:22:03,897 - INFO - 
+Saving forecasting splits...
+2026-04-27 22:22:03,897 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_X_train.npy - shape (665, 50, 1)
+2026-04-27 22:22:03,897 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_X_val.npy - shape (142, 50, 1)
+2026-04-27 22:22:03,898 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_X_test.npy - shape (143, 50, 1)
+2026-04-27 22:22:03,898 - INFO - 
+Saving forecasting targets...
+2026-04-27 22:22:03,898 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_y_train.npy - shape (665, 1)
+2026-04-27 22:22:03,899 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_y_val.npy - shape (142, 1)
+2026-04-27 22:22:03,899 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_y_test.npy - shape (143, 1)
+2026-04-27 22:22:03,899 - INFO - 
+Saving classification splits...
+2026-04-27 22:22:03,900 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_X_train.npy - shape (350, 50, 1)
+2026-04-27 22:22:03,900 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_y_train.npy - shape (350,)
+2026-04-27 22:22:03,900 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_X_val.npy - shape (75, 50, 1)
+2026-04-27 22:22:03,901 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_y_val.npy - shape (75,)
+2026-04-27 22:22:03,901 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_X_test.npy - shape (75, 50, 1)
+2026-04-27 22:22:03,901 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_y_test.npy - shape (75,)
+2026-04-27 22:22:03,902 - INFO - 
+======================================================================
+2026-04-27 22:22:03,902 - INFO - SAVING SCALERS
+2026-04-27 22:22:03,902 - INFO - ======================================================================
+2026-04-27 22:22:03,902 - INFO - Saved scaler: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_X_scaler.pkl
+2026-04-27 22:22:03,903 - INFO - Saved scaler: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\forecasting_y_scaler.pkl
+2026-04-27 22:22:03,903 - INFO - Saved scaler: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\data\classification_X_scaler.pkl
+2026-04-27 22:22:03,903 - INFO - 
+======================================================================
+2026-04-27 22:22:03,903 - INFO - CREATING METADATA AND PLOTS
+2026-04-27 22:22:03,903 - INFO - ======================================================================
+2026-04-27 22:22:03,905 - INFO - 
+Saved metadata: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\tables\dataset_split_summary.csv
+2026-04-27 22:22:03,907 - INFO - 
+          task split      X_shape  y_shape  sample_count  sequence_length  feature_count
+   forecasting train (665, 50, 1) (665, 1)           665               50              1
+   forecasting   val (142, 50, 1) (142, 1)           142               50              1
+   forecasting  test (143, 50, 1) (143, 1)           143               50              1
+classification train (350, 50, 1)   (350,)           350               50              1
+classification   val  (75, 50, 1)    (75,)            75               50              1
+classification  test  (75, 50, 1)    (75,)            75               50              1
+2026-04-27 22:22:03,908 - INFO - Saved class distribution: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\tables\class_distribution.csv
+2026-04-27 22:22:03,909 - INFO - 
+split  class_0  class_1  class_2
+train      120      116      114
+  val       24       25       26
+ test       23       26       26
+2026-04-27 22:22:03,909 - INFO - 
+Creating distribution plots...
+2026-04-27 22:22:04,216 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\plots\forecasting_target_distribution_train_val_test.png
+2026-04-27 22:22:04,438 - INFO - Saved: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\plots\classification_distribution_train_val_test.png
+2026-04-27 22:22:04,438 - INFO - 
+======================================================================
+2026-04-27 22:22:04,438 - INFO - STANDARDIZATION COMPLETE
+2026-04-27 22:22:04,438 - INFO - ======================================================================
+2026-04-27 22:22:04,438 - INFO - All outputs saved to: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline
+2026-04-27 22:22:04,438 - INFO - Log file: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\standardized_synthetic_pipeline\logs\standardize_synthetic_dataset.log

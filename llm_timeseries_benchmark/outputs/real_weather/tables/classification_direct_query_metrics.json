@@ -1,0 +1,10 @@
+{
+  "method": "direct_query",
+  "task": "classification",
+  "metrics": {
+    "accuracy": 0.27075812274368233,
+    "precision": 0.28450534736699373,
+    "recall": 0.27075812274368233,
+    "f1": 0.25519702222201157
+  }
+}

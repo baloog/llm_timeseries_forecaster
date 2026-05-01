@@ -1,0 +1,10 @@
+{
+  "method": "tokenization",
+  "task": "classification",
+  "metrics": {
+    "accuracy": 0.5126353790613718,
+    "precision": 0.5146592884994559,
+    "recall": 0.5126353790613718,
+    "f1": 0.5128834066933917
+  }
+}

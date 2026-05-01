@@ -1,0 +1,7 @@
+task,split,X_shape,y_shape,sample_count,sequence_length,feature_count
+forecasting,train,"(665, 50, 1)","(665, 1)",665,50,1
+forecasting,val,"(142, 50, 1)","(142, 1)",142,50,1
+forecasting,test,"(143, 50, 1)","(143, 1)",143,50,1
+classification,train,"(350, 50, 1)","(350,)",350,50,1
+classification,val,"(75, 50, 1)","(75,)",75,50,1
+classification,test,"(75, 50, 1)","(75,)",75,50,1

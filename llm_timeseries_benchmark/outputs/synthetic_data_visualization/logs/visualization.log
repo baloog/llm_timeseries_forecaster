@@ -1,0 +1,23 @@
+2026-04-28 00:05:06,347 - INFO - Project root: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark
+2026-04-28 00:05:06,348 - INFO - Data directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\data\processed
+2026-04-28 00:05:06,348 - INFO - Output directory: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization
+2026-04-28 00:05:06,348 - INFO - Loaded classification_data shape: (500, 50)
+2026-04-28 00:05:06,348 - INFO - Loaded classification_labels shape: (500,)
+2026-04-28 00:05:06,348 - INFO - Loaded forecasting_data shape: (1000,)
+2026-04-28 00:05:06,349 - INFO - forecasting_targets.npy was not found. Derived 950 forecasting targets from the raw 1D series.
+2026-04-28 00:05:06,350 - INFO - Visualization classification sequences shape: (500, 50)
+2026-04-28 00:05:06,350 - INFO - Visualization forecasting windows shape: (950, 50)
+2026-04-28 00:05:06,350 - INFO - Visualization forecasting targets shape: (950,)
+2026-04-28 00:05:06,352 - INFO - Saved summary table: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\tables\data_summary.csv
+2026-04-28 00:05:06,506 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\classification_random_sequences.png
+2026-04-28 00:05:06,655 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\class_0_sequences.png
+2026-04-28 00:05:06,804 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\class_1_sequences.png
+2026-04-28 00:05:06,973 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\class_2_sequences.png
+2026-04-28 00:05:07,117 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\class_mean_patterns.png
+2026-04-28 00:05:07,286 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\class_variability_patterns.png
+2026-04-28 00:05:08,363 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\forecasting_input_vs_target.png
+2026-04-28 00:05:08,506 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\forecasting_target_distribution.png
+2026-04-28 00:05:08,791 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\sequence_heatmap.png
+2026-04-28 00:05:08,874 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\class_distribution.png
+2026-04-28 00:05:09,006 - INFO - Saved plot: F:\PythonProject\git_repo_rev\llm_timeseries_benchmark\outputs\synthetic_data_visualization\plots\sequence_trend_distribution.png
+2026-04-28 00:05:09,006 - INFO - Synthetic data visualization completed successfully.
